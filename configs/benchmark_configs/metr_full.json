@@ -1,0 +1,30 @@
+{
+  "name": "paper_plan_metr_full",
+  "evidence_status": "NEW_PREPARED_CONFIG_NOT_A_PAPER_RESULT_REPRODUCTION",
+  "model": "madrdif",
+  "paper_variant": "full",
+  "dataset": "metr",
+  "seed": null,
+  "epochs": 200,
+  "patience": 40,
+  "batch_size": 4,
+  "learning_rate": 0.0005,
+  "n_s": 104,
+  "n_m": 52,
+  "n_u": 103,
+  "blocks": 3,
+  "layers": 2,
+  "feed": 256,
+  "head": 4,
+  "result_run_id": null,
+  "expected_paper_metrics": null,
+  "provenance": {
+    "epochs_patience_batch_lr_blocks_layers": "paper/main.tex",
+    "node_counts": "existing dataset and split arr_0; independently validated",
+    "masked_nodes": "existing per-dataset historical settings; not specified in paper",
+    "feed_head": "adopted from available PEMS04 model configuration; not specified in paper",
+    "seed": "caller must explicitly supply a seed; original paper repeat list unknown",
+    "ablation": "newly prepared single-module removal; not historical Table II config"
+  },
+  "frequency_prefill": "observed"
+}

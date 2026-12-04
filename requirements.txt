@@ -1,0 +1,10 @@
+# Current import-verified runtime, not the original training lockfile.
+# Python 3.9.21; CUDA-enabled torch is required by the preserved trainer.
+--extra-index-url https://download.pytorch.org/whl/cu116
+torch==1.13.1+cu116
+numpy==1.24.3
+pandas==2.0.3
+scipy==1.9.1
+networkx==3.1
+joblib==1.4.2
+tables==3.9.2
